@@ -7,3 +7,5 @@ header>div{min-width:0;flex:1}.header-data{flex-shrink:0;background:#204c37;colo
 .gift-check-new{color:#245786}.gift-check h4{margin:16px 0 6px;font-size:15px}
 .tile,.primary{color:#fff}.tile{border-color:#d65a63}.tile:active,.primary:active{background:#94232d}.delete{background:#70262b}.annual-jul{background:#b52632}
 header{position:relative;padding-top:48px}.mistletoe{position:absolute;top:4px;left:50%;transform:translateX(-50%);width:104px;height:40px;pointer-events:none}
+
+.status-tabs{display:grid;grid-template-columns:1fr 1fr;gap:8px}.status-tabs button{background:#e5e2de;color:#202124;border:1px solid #aaa6a1}.status-tabs button[aria-pressed="true"]{background:#b52632;color:#fff;border-color:#94232d}
