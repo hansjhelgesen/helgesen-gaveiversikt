@@ -11,3 +11,5 @@ header{position:relative;padding-top:48px}.mistletoe{position:absolute;top:4px;l
 .status-tabs{display:grid;grid-template-columns:1fr 1fr;gap:8px}.status-tabs button{background:#e5e2de;color:#202124;border:1px solid #aaa6a1}.status-tabs button[aria-pressed="true"]{background:#b52632;color:#fff;border-color:#94232d}
 
 .status-view-tabs{margin-top:8px}.status-view-tabs button{font-size:14px}.status-view-tabs button[aria-pressed="true"]{background:#204c37;border-color:#204c37;color:#fff}
+
+.person-item{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;padding:8px 0}.person-item>div:first-child{min-width:0;overflow-wrap:anywhere}.person-item .actions{flex-wrap:nowrap;gap:5px;align-items:center}.person-item .actions button{min-height:44px;padding:6px 9px;font-size:12px}.person-item .delete{width:44px;display:grid;place-items:center;padding:0}
