@@ -9,3 +9,5 @@ header>div{min-width:0;flex:1}.header-data{flex-shrink:0;background:#204c37;colo
 header{position:relative;padding-top:48px}.mistletoe{position:absolute;top:4px;left:50%;transform:translateX(-50%);width:104px;height:40px;pointer-events:none}
 
 .status-tabs{display:grid;grid-template-columns:1fr 1fr;gap:8px}.status-tabs button{background:#e5e2de;color:#202124;border:1px solid #aaa6a1}.status-tabs button[aria-pressed="true"]{background:#b52632;color:#fff;border-color:#94232d}
+
+.status-view-tabs{margin-top:8px}.status-view-tabs button{font-size:14px}.status-view-tabs button[aria-pressed="true"]{background:#204c37;border-color:#204c37;color:#fff}
