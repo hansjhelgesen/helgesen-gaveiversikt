@@ -24,3 +24,5 @@ header{position:relative;padding-top:48px}.mistletoe{position:absolute;top:4px;l
 
 /* Romsligere hovedmeny, tilpasset tilgjengelig skjermhøyde. */
 #home .menu{gap:clamp(6px,1.2dvh,12px)}#home .tile{min-height:clamp(44px,calc((100dvh - 300px)/5),88px);padding:8px 14px;grid-template-columns:36px 1fr 18px}#home .tile strong{font-size:18px}#home .tile>span:first-child{font-size:30px!important}@media(max-height:600px){#home .menu{gap:4px}#home .tile{padding:4px 10px;min-height:44px}}
+
+.klarna-check{display:flex;align-items:center;gap:10px;min-height:44px}.klarna-check input{width:22px;height:22px;margin:0;accent-color:#b52632}.home-payment{display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px 10px;font-size:12px;border-top:1px solid #b8b5b1;margin-top:6px;padding-top:6px}.gift-payment{display:block;font-size:11px;color:#51545a;margin-top:2px}#home .tile{min-height:clamp(44px,calc((100dvh - 340px)/5),88px)}@media(max-height:600px){#home .tile{min-height:44px}}
